@@ -101,6 +101,7 @@ In summary:
 
 1. git pull
 2. vim android/build.gradle (bump the version number)
+3. git commit android/build.gradle
 3. git tag vX.X.X
 4. git push &lt;new_tag&gt; 
 5. make clean; make github

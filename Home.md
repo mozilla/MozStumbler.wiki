@@ -1,4 +1,4 @@
-Welcome to the MozStumbler wiki!
+# Developer Docs
 
 The application is divided between:
 * the non-ui [stumbler service](libstumbler-design-doc), and

@@ -8,5 +8,5 @@ The [stumbler service](libstumbler-design-doc) is currently used in Firefox for 
 
 Where to find us:
 
-IRC:  #geo on irc.mozilla.org
-The mailing list: https://lists.mozilla.org/listinfo/dev-geolocation
+* IRC:  #geo on irc.mozilla.org
+* The mailing list: https://lists.mozilla.org/listinfo/dev-geolocation

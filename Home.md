@@ -10,3 +10,8 @@ Where to find us:
 
 * IRC:  #geo on irc.mozilla.org
 * The mailing list: https://lists.mozilla.org/listinfo/dev-geolocation
+
+
+Platform specific setup for builds:
+
+* [Redhat based](RedhatBuildSetup)

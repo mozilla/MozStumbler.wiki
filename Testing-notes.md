@@ -32,5 +32,3 @@ Look at org.mozilla.mozstumbler.service.stumblerthread.motiondetection.LegacyMot
         return i;
     }
 ```
-
-howLongUntilMotionSensorRun

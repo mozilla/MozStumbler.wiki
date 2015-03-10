@@ -32,3 +32,9 @@ Look at org.mozilla.mozstumbler.service.stumblerthread.motiondetection.LegacyMot
         return i;
     }
 ```
+
+Asserting a toast:
+```java
+ ShadowHandler.idleMainLooper();
+ assertThat( ShadowToast.getTextOfLatestToast(), equalTo("Please enter a value."));
+```

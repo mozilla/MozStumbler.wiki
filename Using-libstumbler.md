@@ -1,1 +1,49 @@
-# High level overview
+#### High level overview
+
+The Mozilla Stumbler Android client contains a library within it that power all the stumbling.  You can now use it for your own stumbling needs.  Add our AAR file as a module to your project and you can start stumbling.
+
+The stumbling mode is different than what you see in the normal Android client.  Our regular Mozilla Stumbler will do what we call 'active' stumbling.  We scan for wifi routers, cell towers and a GPS provided lat/long highly frequently in 'active' mode.  This causes high power drain and is unsuitale for embedding for most cases.
+
+When we embed the stumbler into Firefox for Android, the stumbler can be run in a 'passive' mode.  In passive mode, the stumbler
+listens for GPS fixes and when we have that - the stumbler will scan for all visible wifi routers and cell towers.   By only activating when another Android application has acquired the GPS fix - the power consumption of our library is reduced drastically.   A typical phone will already have cell antennas powered up, and Android itself is typically scanning for wifi routers constantly anyway.
+
+## Code
+
+Ignoring the import statments for a moment, starting the passive stumbling service is fairly straight forward.  You only need to configure a set of internal services that the stumbler requires to start running.
+
+```java
+// Setup ServiceConfig and ServiceLocator
+ServiceConfig svcConfig = new ServiceConfig();
+svcConfig.put(IHttpUtil.class,
+        ServiceConfig.load("org.mozilla.mozstumbler.service.core.http.HttpUtil"));
+svcConfig.put(ISystemClock.class,
+        ServiceConfig.load("org.mozilla.mozstumbler.svclocator.services.SystemClock"));
+svcConfig.put(ILogger.class,
+        ServiceConfig.load("org.mozilla.mozstumbler.svclocator.services.log.ProductionLogger"));
+
+ServiceLocator.newRoot(svcConfig);
+// The hex value below is an application specific API key
+Intent i = PassiveServiceReceiver.createStartIntent("69702f37-5b49-4fbb-856d-87cbd379911b",
+        "Just Another User-Agent");
+startService(i);
+```
+
+## Configuration in your AndroidManifest
+
+We schedule jobs to upload data into Ichnaea using two XML descriptors in your `AndroidManifest.xml` file.
+
+```xml
+        <receiver android:name="org.mozilla.mozstumbler.service.uploadthread.UploadAlarmReceiver"/>
+        <service android:name="org.mozilla.mozstumbler.service.uploadthread.UploadAlarmReceiver$UploadAlarmService"/>
+```
+
+Once you've got those two lines of XML in, and the code listed above that - your application should be able to start stumbling in the background.
+
+The [DemoStumbler](https://github.com/crankycoder/DemoStumbler/) project is a good example which shows you all the code you need, an XML file that is configured correctly and some extra goodies in your Gradle build so that even the Android SDK will install correctly.
+
+Note that the AAR file in the DemoStumbler is only meant for demonstration purposes.  You should obtain a copy of the AAR file either directly from the Stumbler git repository. 
+
+# Things to come
+ * A proper release mechanism for the AAR file.
+ * MLS geolocate API support
+ * GPS-free and TCP/IP free geolocation based on local data and device visible cell tower and wifi radios

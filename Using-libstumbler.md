@@ -43,6 +43,9 @@ The [DemoStumbler](https://github.com/crankycoder/DemoStumbler/) project is a go
 
 Note that the AAR file in the DemoStumbler is only meant for demonstration purposes.  You should obtain a copy of the AAR file either directly from the Stumbler git repository. 
 
+# Compiling the latest library from source
+
+
 # Things to come
  * A proper release mechanism for the AAR file.
  * MLS geolocate API support

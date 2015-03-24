@@ -1,17 +1,9 @@
 ### Ubuntu 64-bit 14.04 build instructions
 
 ```
-sudo apt-get update
-sudo apt-get install lib32stdc++6
-sudo apt-get install lib32z1
-```
-
-Install Oracle JDK7
-
-```
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install oracle-java7-installer
+sudo apt-get install lib32stdc++6 lib32z1 make oracle-java7-installer
 ```
 
 Set your JAVA_HOME and add JAVA_HOME to your executable path:

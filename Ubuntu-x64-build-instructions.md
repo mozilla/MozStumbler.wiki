@@ -21,4 +21,6 @@ cd MozStumbler
 make clean; make test
 ```
 
-It's important that you run either `make clean` or `make debug`.  We use an Android deployer to setup your Android SDK for you, but you need to run `make clean` or `make debug` to get that to run the first time.
+It's important that you run either `make clean` or `make debug`.  We use an Android deployer to setup your Android SDK for you, but you need make to run twice in order to get the Android SDK to install to completion.
+
+Think of it as our tribute to LaTeX.

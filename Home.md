@@ -6,6 +6,8 @@ The application is divided between:
 
 The [stumbler service](libstumbler-design-doc) is currently used in Firefox for Android (a.k.a. Fennec).
 
+To read more on how to use the stumbler service in your own application, you can look at [using libstumbler](Using-libstumbler).
+
 Where to find us:
 
 * IRC:  #geo on irc.mozilla.org
@@ -15,3 +17,4 @@ Where to find us:
 Platform specific setup for builds:
 
 * [Redhat based](RedhatBuildSetup)
+* [Ubuntu 14.04](Ubuntu-x64-build-instructions)

@@ -79,3 +79,16 @@ One you are in the `libraries/stumbler` directory, issuing `make` will build you
 # Things to come
  * MLS geolocate API support
  * GPS-free and TCP/IP free geolocation based on local data and device visible cell tower and wifi radios
+
+# Miscellaneous details:
+
+The primary JCenter repository is here:
+ * http://jcenter.bintray.com/com/crankycoder/stumbler/
+
+The more up to date repository is in bintray, but it should get sync'd
+to jcenter on a nightly basis.
+ * http://dl.bintray.com/crankycoder/libMozStumbler/org/mozilla/mozstumbler/stumbler/
+ * http://dl.bintray.com/crankycoder/libMozStumbler/com/crankycoder/stumbler/
+
+The jcenter repository lags the dl.bintray.com repositories by about
+24 hours, so this may have changed by the time you read this.

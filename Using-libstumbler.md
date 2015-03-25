@@ -7,9 +7,36 @@ The stumbling mode is different than what you see in the normal Android client. 
 When we embed the stumbler into Firefox for Android, the stumbler can be run in a 'passive' mode.  In passive mode, the stumbler
 listens for GPS fixes and when we have that - the stumbler will scan for all visible wifi routers and cell towers.   By only activating when another Android application has acquired the GPS fix - the power consumption of our library is reduced drastically.   A typical phone will already have cell antennas powered up, and Android itself is typically scanning for wifi routers constantly anyway.
 
+## Just show me the code!
+
+We have an application [DemoStumbler](https://github.com/mozilla/DemoStumbler/) which should build easily that has everything you need to stumble passively.
+
 ## Code
 
-Ignoring the import statments for a moment, starting the passive stumbling service is fairly straight forward.  You only need to configure a set of internal services that the stumbler requires to start running.
+The latest released library is always available in bintray in the [libMozStumbler](https://bintray.com/crankycoder/libMozStumbler/libMozStumbler/view) repository.
+
+Update your gradle build to include the libmozstumbler maven repository:
+
+```javascript
+repositories {
+   maven { url "http://dl.bintray.com/crankycoder/libMozStumbler" }
+}
+```
+
+Then add a dependency on the library:
+
+```javascript
+dependencies {
+    ...
+    compile 'org.mozilla.mozstumbler:stumbler:1.7.10'
+}
+```
+
+That's it for pulling in the library.  We always version the library with the same version tag as an actual Mozstumbler Client release.
+
+Now lets look at the code you'll need to get up and running.
+
+Ignoring the import statments for a moment, starting the passive stumbling service is fairly straight forward.  You need to configure a set of internal services that the stumbler requires to start running.  These are basically objects which are injected into a service locator so that any potential caller can find a reference to an object given a name.
 
 ```java
 // Setup ServiceConfig and ServiceLocator
@@ -45,8 +72,10 @@ Note that the AAR file in the DemoStumbler is only meant for demonstration purpo
 
 # Compiling the latest library from source
 
+You can find the latest code here: https://github.com/mozilla/MozStumbler/tree/dev/libraries/stumbler
 
+One you are in the `libraries/stumbler` directory, issuing `make` will build you a usable Android Library Package (AAR file).  You can use the AAR directly, but we do recommend just using Maven.  It's a lot easier. Trust us.
+ 
 # Things to come
- * A proper release mechanism for the AAR file.
  * MLS geolocate API support
  * GPS-free and TCP/IP free geolocation based on local data and device visible cell tower and wifi radios

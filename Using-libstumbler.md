@@ -13,6 +13,8 @@ We have an application [DemoStumbler](https://github.com/mozilla/DemoStumbler/) 
 
 ## Code
 
+[ ![Download](https://api.bintray.com/packages/crankycoder/libMozStumbler/libMozStumbler/images/download.svg) ](https://bintray.com/crankycoder/libMozStumbler/libMozStumbler/_latestVersion)
+
 The latest released library is always available in bintray in the [libMozStumbler](https://bintray.com/crankycoder/libMozStumbler/libMozStumbler/view) repository.
 
 Update your gradle build to include the libmozstumbler maven repository:

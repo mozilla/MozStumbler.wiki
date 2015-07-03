@@ -68,7 +68,7 @@ We schedule jobs to upload data into Ichnaea using two XML descriptors in your `
 
 Once you've got those two lines of XML in, and the code listed above that - your application should be able to start stumbling in the background.
 
-The [DemoStumbler](https://github.com/crankycoder/DemoStumbler/) project is a good example which shows you all the code you need, an XML file that is configured correctly and some extra goodies in your Gradle build so that even the Android SDK will install correctly.
+The [DemoStumbler](https://github.com/mozilla/DemoStumbler/) project is a good example which shows you all the code you need, an XML file that is configured correctly and some extra goodies in your Gradle build so that even the Android SDK will install correctly.
 
 Note that the AAR file in the DemoStumbler is only meant for demonstration purposes.  You should obtain a copy of the AAR file either directly from the Stumbler git repository. 
 

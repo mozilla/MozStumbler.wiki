@@ -4,9 +4,7 @@ The application is divided between:
 * the non-ui [[stumbler service|libstumbler-design-doc]], and
 * the client, which produces the Mozilla Stumbler app
 
-The [[stumbler service|libstumbler-design-doc]] was used in Firefox for Android (a.k.a. Fennec) up to version 68. This was not included in version 79 and later (a.k.a. Fenix)
-
-To read more on how to use the stumbler service in your own application, you can look at [[using libstumbler|Using-libstumbler]].
+The [[stumbler service|libstumbler-design-doc]] was used in Firefox for Android (a.k.a. Fennec) up to version 68. This was not included in version 79 and later (a.k.a. Fenix).
 
 Where to find us:
 

@@ -8,9 +8,8 @@ The [[stumbler service|libstumbler-design-doc]] was used in Firefox for Android 
 
 Where to find us:
 
-* IRC:  #geo on irc.mozilla.org
-* The mailing list: https://lists.mozilla.org/listinfo/dev-geolocation
-
+* Matrix: [#location](https://chat.mozilla.org/#/room/#location:mozilla.org) on [chat.mozilla.org](https://chat.mozilla.org/)
+* Mailing list: https://discourse.mozilla.org/c/location/506
 
 Platform specific setup for builds:
 
